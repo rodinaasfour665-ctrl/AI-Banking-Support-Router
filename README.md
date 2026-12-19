@@ -2,7 +2,7 @@
 
 **Understand the question. Identify the intent. Route to the right team.**
 
-Floosak 3andena is an NLP-powered banking support web app that classifies English customer inquiries into banking intents and suggests the appropriate support department. It combines a pretrained **MiniLM sentence encoder** with a **Logistic Regression** classifier, presented through a custom **Streamlit** interface.
+an NLP-powered banking support web app that classifies English customer inquiries into banking intents and suggests the appropriate support department. It combines a pretrained **MiniLM sentence encoder** with a **Logistic Regression** classifier, presented through a custom **Streamlit** interface.
 
 
 ## Features
