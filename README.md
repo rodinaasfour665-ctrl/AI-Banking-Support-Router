@@ -24,18 +24,14 @@ The project uses the **BANKING77** dataset (77 banking intents). The Jupyter not
 **Requirements:** Python 3.11, internet access for the initial pretrained encoder download, and the files in this repository.
 
 ```bash
-# 1. Clone and open the project
-git clone https://github.com/YOUR_USERNAME/Floosak-3andena.git
-cd Floosak-3andena
-
-# 2. Create and activate a virtual environment (Windows)
+# 1. Create and activate a virtual environment (Windows)
 py -3.11 -m venv .venv
 .venv\Scripts\activate
 
-# 3. Install dependencies
+# 2. Install dependencies
 python -m pip install -r requirements.txt
 
-# 4. Start the application
+# 3. Start the application
 python -m streamlit run app.py
 ```
 
@@ -46,7 +42,7 @@ The app opens in your browser, usually at **http://localhost:8501**. On the firs
 ## Project Files
 
 ```text
-Floosak-3andena/
+AI-Banking-Support-Router/
 ├── app.py                             # Streamlit interface and inference
 ├── assets/bank.webp                   # UI visual asset
 ├── banking_data/                      # BANKING77 train/test data and labels
