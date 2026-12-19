@@ -1,10 +1,9 @@
-# Floosak 3andena — AI Banking Support Router
+# AI Banking Support Router
 
 **Understand the question. Identify the intent. Route to the right team.**
 
 Floosak 3andena is an NLP-powered banking support web app that classifies English customer inquiries into banking intents and suggests the appropriate support department. It combines a pretrained **MiniLM sentence encoder** with a **Logistic Regression** classifier, presented through a custom **Streamlit** interface.
 
-![Floosak 3andena interface](assets/bank.webp)
 
 ## Features
 
